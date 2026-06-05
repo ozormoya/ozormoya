@@ -1,6 +1,6 @@
 # Ozor Moya
 
-**Data Analytics Fellow · Amazon Retail Lead · IT & ML Practitioner**
+**Data Analytics Fellow · IT & ML Practitioner**
 
 ---
 
@@ -8,7 +8,7 @@
 
 I'm transitioning into data analytics with a background in retail operations and IT support. Currently a Data Analytics Fellow at The Knowledge House, where I build end-to-end machine learning pipelines, run statistical analyses, and turn raw datasets into actionable insights.
 
-I'm actively looking for data analyst or junior data scientist roles where I can contribute from day one.
+I'm actively looking for data analyst or junior data scientist roles where I can contribute my skills to solve real world problems.
 
 ---
 
@@ -38,12 +38,6 @@ I'm actively looking for data analyst or junior data scientist roles where I can
 
 ## Featured Projects
 
-### 🔍 Fraud Detection — PaySim Dataset
-Built a classification pipeline to detect fraudulent financial transactions using Random Forest and Gradient Boosting. Caught and resolved a data leakage issue that was inflating model performance — final F1 score reflects a realistic, deployable model.
-> Python · scikit-learn · pandas · EDA · Feature Engineering
-
----
-
 ### 🎵 Music Recommendation System
 Unsupervised ML pipeline on a ~28,000-song lyrics dataset. Applied NLP preprocessing, PCA (14 components, 88.5% variance retained), and KMeans clustering (k=12) to group songs by lyrical similarity and surface recommendations.
 > Python · KMeans · PCA · NLTK · scikit-learn
@@ -53,6 +47,12 @@ Unsupervised ML pipeline on a ~28,000-song lyrics dataset. Applied NLP preproces
 ### 📊 Inventory Management Dashboard — Indigo Wellness Group
 Single-file HTML dashboard for a multi-location wellness practice. Features CSV/XLSX/PDF ingestion, status tracking, auto inventory updates, and a local rule-based assistant for staff use.
 > HTML · JavaScript · CSV/XLSX parsing
+
+---
+
+### 🔍 Fraud Detection — PaySim Dataset
+Built a classification pipeline to detect fraudulent financial transactions using Random Forest and Gradient Boosting. Caught and resolved a data leakage issue that was inflating model performance — final F1 score reflects a realistic, deployable model.
+> Python · scikit-learn · pandas · EDA · Feature Engineering
 
 ---
 
